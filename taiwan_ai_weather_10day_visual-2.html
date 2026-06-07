@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>台灣・雙北 AI 動態天氣預報｜2026/06/07–06/16</title>
+<style>
+:root{--bg:#06111f;--panel:rgba(8,24,45,.74);--line:rgba(120,210,255,.38);--text:#eaf8ff;--muted:#9fc3d2;--cyan:#5ee7ff;--blue:#5798ff;--violet:#9b7cff;--warn:#ffd166;--danger:#ff5c7a;--rain:#65d7ff;--green:#83f28f;}
+*{box-sizing:border-box} body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;background:radial-gradient(circle at 20% 10%,#133c65 0,#071426 35%,#030712 100%);color:var(--text);overflow-x:hidden;}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.sky:before{content:"";position:absolute;inset:-20%;background:conic-gradient(from 160deg at 50% 45%,rgba(68,165,255,.08),rgba(255,255,255,0),rgba(94,231,255,.12),rgba(0,0,0,0));animation:swirl 18s linear infinite}.grid{position:fixed;inset:0;background-image:linear-gradient(rgba(120,210,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(120,210,255,.08) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,transparent,#000 18%,#000 78%,transparent);z-index:0}.rain{position:fixed;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(115deg,rgba(101,215,255,.0) 0 47%,rgba(101,215,255,.36) 48% 50%,rgba(101,215,255,0) 51% 100%);background-size:22px 70px;opacity:.28;animation:rain 850ms linear infinite}.lightning{position:fixed;inset:0;z-index:2;pointer-events:none;background:rgba(255,255,255,0);animation:flash 8s infinite}.wrap{position:relative;z-index:3;max-width:1180px;margin:0 auto;padding:26px 16px 40px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:stretch}.card{border:1px solid var(--line);background:linear-gradient(180deg,rgba(10,31,56,.86),rgba(5,14,29,.72));box-shadow:0 0 42px rgba(64,168,255,.12), inset 0 0 28px rgba(94,231,255,.05);border-radius:28px;backdrop-filter:blur(14px);overflow:hidden}.headline{padding:28px}.tag{display:inline-flex;gap:8px;align-items:center;color:#06111f;background:linear-gradient(90deg,var(--cyan),#c0f7ff);border-radius:999px;padding:7px 13px;font-weight:800;font-size:13px}h1{font-size:clamp(32px,6vw,68px);line-height:1.02;margin:18px 0 14px;letter-spacing:-1.8px}.sub{font-size:18px;color:var(--muted);line-height:1.7}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}.metric{padding:16px;border:1px solid rgba(120,210,255,.22);border-radius:20px;background:rgba(255,255,255,.04)}.metric b{display:block;font-size:30px}.metric span{color:var(--muted);font-size:13px}.radar{min-height:450px;position:relative;display:flex;align-items:center;justify-content:center}.taiwan{position:absolute;width:170px;height:330px;background:linear-gradient(180deg,rgba(131,242,143,.9),rgba(94,231,255,.65));border-radius:55% 45% 60% 40% / 45% 55% 45% 55%;transform:rotate(20deg);filter:drop-shadow(0 0 24px rgba(94,231,255,.5));opacity:.9}.zone{position:absolute;border:1px dashed rgba(255,255,255,.36);border-radius:50%;animation:pulse 3.6s ease-out infinite}.z1{width:155px;height:155px;top:70px;right:205px;border-color:rgba(255,92,122,.9)}.z2{width:260px;height:260px;top:86px;left:145px;border-color:rgba(255,209,102,.8);animation-delay:.7s}.z3{width:410px;height:410px;border-color:rgba(94,231,255,.42);animation-delay:1.4s}.storm{position:absolute;width:210px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(255,92,122,.45),rgba(255,209,102,.22),rgba(94,231,255,0));filter:blur(2px);animation:stormMove 9s ease-in-out infinite}.s1{top:92px;right:135px}.s2{bottom:95px;left:135px;animation-delay:2.2s}.labels{position:absolute;inset:0}.label{position:absolute;padding:9px 12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.35);border-radius:999px;font-size:13px}.north{top:65px;right:70px}.central{left:55px;top:230px}.south{left:105px;bottom:95px}.timeline{margin-top:18px;padding:22px}.sectionTitle{font-size:22px;margin:0 0 12px}.hours{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}.hour{position:relative;min-height:126px;border:1px solid rgba(120,210,255,.18);border-radius:18px;padding:12px;background:rgba(255,255,255,.035);overflow:hidden}.bar{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(94,231,255,.65),rgba(255,92,122,.82));border-radius:18px 18px 0 0;animation:rise 1.5s ease-out both}.hour b{position:relative;z-index:2}.hour span{position:relative;z-index:2;display:block;margin-top:6px;color:var(--muted);font-size:12px}.days{display:grid;grid-template-columns:repeat(10,1fr);gap:10px;margin-top:18px}.day{border:1px solid rgba(120,210,255,.2);border-radius:20px;padding:14px;background:rgba(255,255,255,.04);min-height:172px;position:relative;overflow:hidden}.day:after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--risk);background:linear-gradient(180deg,rgba(94,231,255,.08),rgba(94,231,255,.35),rgba(255,92,122,.44));animation:wave 2.8s ease-in-out infinite}.day h3{margin:0;font-size:15px}.day .date{color:var(--muted);font-size:12px}.day .temp{font-size:23px;font-weight:900;margin:14px 0 4px}.day p{position:relative;z-index:2;margin:0;color:#cdeaf5;font-size:13px;line-height:1.45}.risk{display:inline-block;margin-top:10px;padding:4px 8px;border-radius:999px;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18);font-size:12px}.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.legend div{padding:14px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(120,210,255,.16);color:#cdeaf5}.ticker{margin-top:18px;white-space:nowrap;overflow:hidden;border-radius:18px;border:1px solid rgba(120,210,255,.22);background:rgba(0,0,0,.28)}.ticker span{display:inline-block;padding:14px 0;animation:ticker 28s linear infinite;color:#d7f7ff}.foot{margin-top:16px;color:var(--muted);font-size:13px;line-height:1.7}.btn{display:inline-block;margin-top:14px;padding:12px 16px;border-radius:14px;background:linear-gradient(90deg,var(--cyan),var(--blue));color:#02101c;text-decoration:none;font-weight:900}@keyframes rain{to{background-position:-22px 70px}}@keyframes swirl{to{transform:rotate(360deg)}}@keyframes pulse{0%{transform:scale(.7);opacity:0}45%{opacity:1}100%{transform:scale(1.28);opacity:0}}@keyframes stormMove{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,28px) scale(1.15)}}@keyframes flash{0%,92%,100%{background:rgba(255,255,255,0)}93%{background:rgba(255,255,255,.35)}94%{background:rgba(255,255,255,0)}95%{background:rgba(255,255,255,.22)}}@keyframes rise{from{height:0}to{height:var(--h)}}@keyframes wave{0%,100%{opacity:.55;transform:translateY(0)}50%{opacity:.95;transform:translateY(-7px)}}@keyframes ticker{from{transform:translateX(100%)}to{transform:translateX(-100%)}}@media(max-width:900px){.hero{grid-template-columns:1fr}.days{grid-template-columns:repeat(2,1fr)}.hours{grid-template-columns:repeat(2,1fr)}.legend{grid-template-columns:1fr}.radar{min-height:360px}.metrics{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="sky"></div><div class="grid"></div><div class="rain"></div><div class="lightning"></div>
+<main class="wrap">
+<section class="hero">
+  <div class="card headline">
+    <div class="tag">AI WEATHER OPS｜2026/06/07 更新</div>
+    <h1>雙北・全台<br>10日雨勢戰情圖</h1>
+    <p class="sub">核心判斷：這不是穩定細雨型，而是「鋒面水氣＋午後熱對流」型。雙北最危險時間窗通常落在午後至傍晚；6/9–6/10、6/12–6/13 屬於高雨勢警戒區。</p>
+    <div class="metrics">
+      <div class="metric"><b>14–18</b><span>午後炸雨高風險時段</span></div>
+      <div class="metric"><b>6/10</b><span>雙北傾盆大雨高峰</span></div>
+      <div class="metric"><b>10天</b><span>前7天預報＋後3天趨勢</span></div>
+    </div>
+  </div>
+  <div class="card radar">
+    <div class="storm s1"></div><div class="storm s2"></div>
+    <div class="zone z1"></div><div class="zone z2"></div><div class="zone z3"></div>
+    <div class="taiwan"></div>
+    <div class="labels">
+      <div class="label north">北北基：午後雷雨／短延時強降雨</div>
+      <div class="label central">中部山區：雷雨、局部強陣雨</div>
+      <div class="label south">南部：西南風水氣＋雷雨</div>
+    </div>
+  </div>
+</section>
+<section class="card timeline">
+  <h2 class="sectionTitle">雙北每日雨勢時間軸｜最像「炸彈雨」的時段</h2>
+  <div class="hours">
+    <div class="hour"><div class="bar" style="--h:18%"></div><b>06–09</b><span>若有鋒面雨帶，清晨可突然下；否則偏悶。</span></div>
+    <div class="hour"><div class="bar" style="--h:26%"></div><b>09–12</b><span>雨勢通常較零散，適合安排移動與拜訪。</span></div>
+    <div class="hour"><div class="bar" style="--h:48%"></div><b>12–14</b><span>地表升溫，雲系開始發展。</span></div>
+    <div class="hour"><div class="bar" style="--h:78%"></div><b>14–16</b><span>午後雷雨啟動，局部短時強降雨。</span></div>
+    <div class="hour"><div class="bar" style="--h:92%"></div><b>16–18</b><span>最高警戒：能見度驟降、積水、雷擊。</span></div>
+    <div class="hour"><div class="bar" style="--h:70%"></div><b>18–20</b><span>對流延續或雨帶移入，仍需看雷達。</span></div>
+    <div class="hour"><div class="bar" style="--h:38%"></div><b>20–24</b><span>若非鋒面型，雨勢多逐漸趨緩。</span></div>
+    <div class="hour"><div class="bar" style="--h:30%"></div><b>00–06</b><span>鋒面接近時可轉為整片雨帶。</span></div>
+  </div>
+</section>
+<section class="card timeline">
+  <h2 class="sectionTitle">2026/06/07–06/16｜雙北 10 日動態預報</h2>
+  <div class="days">
+    <div class="day" style="--risk:42%"><h3>週日</h3><div class="date">06/07</div><div class="temp">25–34°C</div><p>少量降雨，午後局部雷雨。</p><span class="risk">中</span></div>
+    <div class="day" style="--risk:58%"><h3>週一</h3><div class="date">06/08</div><div class="temp">25–31°C</div><p>間歇降雨，上下班留意雨勢。</p><span class="risk">中高</span></div>
+    <div class="day" style="--risk:82%"><h3>週二</h3><div class="date">06/09</div><div class="temp">24–27°C</div><p>雨，時有大雨；不適合長時間戶外。</p><span class="risk">高</span></div>
+    <div class="day" style="--risk:96%"><h3>週三</h3><div class="date">06/10</div><div class="temp">22–26°C</div><p>傾盆大雨風險最高，低窪與機車族注意。</p><span class="risk">極高</span></div>
+    <div class="day" style="--risk:36%"><h3>週四</h3><div class="date">06/11</div><div class="temp">22–26°C</div><p>多雲為主，但地形與午後仍可能有雨。</p><span class="risk">中低</span></div>
+    <div class="day" style="--risk:85%"><h3>週五</h3><div class="date">06/12</div><div class="temp">22–26°C</div><p>多場強陣雨，午後至晚間需警戒。</p><span class="risk">高</span></div>
+    <div class="day" style="--risk:94%"><h3>週六</h3><div class="date">06/13</div><div class="temp">24–27°C</div><p>傾盆大雨機率再升，戶外行程風險高。</p><span class="risk">極高</span></div>
+    <div class="day" style="--risk:54%"><h3>週日</h3><div class="date">06/14</div><div class="temp">25–31°C</div><p>趨勢推估：轉悶熱，午後雷雨型。</p><span class="risk">中</span></div>
+    <div class="day" style="--risk:62%"><h3>週一</h3><div class="date">06/15</div><div class="temp">25–32°C</div><p>趨勢推估：午後短時強降雨仍可能。</p><span class="risk">中高</span></div>
+    <div class="day" style="--risk:56%"><h3>週二</h3><div class="date">06/16</div><div class="temp">25–32°C</div><p>趨勢推估：夏季雷陣雨型，非全天雨。</p><span class="risk">中</span></div>
+  </div>
+  <div class="legend">
+    <div>藍色雨柱：雨勢強度</div><div>紅色脈衝：短延時強降雨</div><div>雷光閃爍：雷雨風險</div><div>後3天：趨勢，不當作逐日精準預報</div>
+  </div>
+  <div class="ticker"><span>即時策略：出門前看雷達回波｜午後 14–18 優先避開長途騎車｜看到雲牆、天色快速變暗、悶熱無風，通常 30–60 分鐘內可能爆雨｜6/9、6/10、6/12、6/13 為高警戒日。</span></div>
+  <p class="foot">資料基礎：中央氣象署縣市預報與即時天氣圖資、New Taipei / Taipei 最新天氣預報；視覺化中的風險高度為依預報文字轉換的「業務/外送行動判斷等級」，不是官方警報等級。</p>
+</section>
+</main>
+</body>
+</html>
